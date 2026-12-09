@@ -40,7 +40,7 @@ df.groupby('device_type')['drives'].mean()
 # H0: There is no difference in average number of drives between drivers who use iPhone and drivers who use Androids.
 # Ha: There is a difference in average number of drives between drivers who use iPhone and drivers who use Androids.
 
-# 2. Choose a signficance level
+# 2. Choose a significance level
 # 5%
 
 # 3. Find the p-value
@@ -57,7 +57,7 @@ stats.ttest_ind(a=iphone_drives, b=android_drives, equal_var=False)
 there is not a statistically significant difference in the average number of drives between drivers who use iPhones
 and drivers who use Androids."""
 
-# Business Insight and recommendations
+# 5. Business Insight and recommendations
 """
 The key business insight is that drivers who use iPhone and drivers who use Android devices have similar average number 
 of drives. Potentical possible next step is to explore more on what other factors might influence the number of drives, 
